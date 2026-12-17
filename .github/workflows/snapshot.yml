@@ -1,0 +1,40 @@
+name: orbit-demo snapshot
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture snapshot
+        env:
+          ORBIT_BASE_URL: https://orbit-demo-83cu.onrender.com
+        run: python3 scripts/snapshot.py
+      - name: Commit snapshot
+        run: |
+          git config user.name "orbit-spike-runner"
+          git config user.email "orbit-spike-runner@users.noreply.github.com"
+          git add snapshots
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "snapshot ${GITHUB_RUN_ID} ${GITHUB_EVENT_NAME}"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            sleep 3
+            git pull --rebase
+          done
+          exit 1

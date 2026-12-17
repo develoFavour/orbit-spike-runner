@@ -1,0 +1,48 @@
+name: orbit-demo SSE measurement
+
+on:
+  workflow_dispatch:
+    inputs:
+      duration_seconds:
+        description: "SSE measurement duration in seconds (max 21000 for a 6 h job limit)"
+        required: false
+        default: "920"
+      burst:
+        description: "Trigger one 30 s burst at 30 s and try a second burst"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  sse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run SSE measurement
+        env:
+          ORBIT_BASE_URL: https://orbit-demo-83cu.onrender.com
+          DURATION_SECONDS: ${{ inputs.duration_seconds }}
+          DO_BURST: ${{ inputs.burst }}
+          RESULT_PATH: results/sse-${{ github.run_id }}.json
+        run: python3 scripts/sse_measure.py
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "orbit-spike-runner"
+          git config user.email "orbit-spike-runner@users.noreply.github.com"
+          git add results 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "no result file to commit"
+            exit 0
+          fi
+          git commit -m "sse result ${GITHUB_RUN_ID}"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            sleep 3
+            git pull --rebase
+          done
+          exit 1
