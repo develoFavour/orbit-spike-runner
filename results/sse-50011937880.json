@@ -1,0 +1,3617 @@
+{
+  "base_url": "https://orbit-demo-83cu.onrender.com",
+  "duration_requested_s": 920.0,
+  "do_burst": true,
+  "burst_at_s": 30.0,
+  "run_id": "50011937880",
+  "started_at": "2026-12-17T08:37:34.226486Z",
+  "connect_ms": 207.4,
+  "sse_status": 200,
+  "sse_headers": {
+    "content-type": "text/event-stream",
+    "cache-control": "no-cache",
+    "x-accel-buffering": null
+  },
+  "connect_error": null,
+  "samples": [
+    {
+      "elapsed_s": 30.0,
+      "label": "before_burst",
+      "at": "2026-12-17T08:38:04.531665Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2169,
+            "failures": 0,
+            "last_success": "2026-12-17T08:37:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2169,
+            "failures": 0,
+            "last_success": "2026-12-17T08:37:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 65054,
+          "delivered": 30,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.2,
+        "cpu_seconds": 27.35,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.56,
+        "uptime_seconds": 65054.75
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 35.0,
+      "label": "burst+5s",
+      "at": "2026-12-17T08:38:09.520432Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2169,
+            "failures": 0,
+            "last_success": "2026-12-17T08:37:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2169,
+            "failures": 0,
+            "last_success": "2026-12-17T08:37:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 65530,
+          "delivered": 506,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": true,
+          "burst_until": "2026-12-17T08:38:34Z"
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.36,
+        "cpu_seconds": 27.42,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.87,
+        "uptime_seconds": 65059.74
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 40.0,
+      "label": "burst+10s",
+      "at": "2026-12-17T08:38:14.501685Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2169,
+            "failures": 0,
+            "last_success": "2026-12-17T08:37:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2169,
+            "failures": 0,
+            "last_success": "2026-12-17T08:37:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 66032,
+          "delivered": 1008,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": true,
+          "burst_until": "2026-12-17T08:38:34Z"
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.58,
+        "cpu_seconds": 27.49,
+        "goroutines": 31,
+        "heap_alloc_mb": 2.17,
+        "uptime_seconds": 65064.72
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 50.0,
+      "label": "burst+20s",
+      "at": "2026-12-17T08:38:24.526325Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2170,
+            "failures": 0,
+            "last_success": "2026-12-17T08:38:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2170,
+            "failures": 0,
+            "last_success": "2026-12-17T08:38:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 67045,
+          "delivered": 2021,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": true,
+          "burst_until": "2026-12-17T08:38:34Z"
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.16,
+        "cpu_seconds": 27.65,
+        "goroutines": 31,
+        "heap_alloc_mb": 2.78,
+        "uptime_seconds": 65074.75
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 60.0,
+      "label": "burst+30s",
+      "at": "2026-12-17T08:38:34.768174Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2170,
+            "failures": 0,
+            "last_success": "2026-12-17T08:38:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2170,
+            "failures": 0,
+            "last_success": "2026-12-17T08:38:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68080,
+          "delivered": 3056,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": true,
+          "burst_until": "2026-12-17T08:38:34Z"
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.75,
+        "cpu_seconds": 27.8,
+        "goroutines": 31,
+        "heap_alloc_mb": 3.38,
+        "uptime_seconds": 65084.99
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 65.0,
+      "label": "burst+35s",
+      "at": "2026-12-17T08:38:39.493698Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2170,
+            "failures": 0,
+            "last_success": "2026-12-17T08:38:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2170,
+            "failures": 0,
+            "last_success": "2026-12-17T08:38:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68088,
+          "delivered": 3064,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.77,
+        "cpu_seconds": 27.8,
+        "goroutines": 31,
+        "heap_alloc_mb": 3.4,
+        "uptime_seconds": 65089.72
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 95.27,
+      "label": "",
+      "at": "2026-12-17T08:39:09.777754Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2171,
+            "failures": 0,
+            "last_success": "2026-12-17T08:38:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2171,
+            "failures": 0,
+            "last_success": "2026-12-17T08:38:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68118,
+          "delivered": 3094,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 17.1,
+        "cpu_seconds": 27.83,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.71,
+        "uptime_seconds": 65120
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 110.05,
+      "label": "",
+      "at": "2026-12-17T08:39:24.558855Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2172,
+            "failures": 0,
+            "last_success": "2026-12-17T08:39:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2172,
+            "failures": 0,
+            "last_success": "2026-12-17T08:39:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68133,
+          "delivered": 3109,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 17.1,
+        "cpu_seconds": 27.84,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.78,
+        "uptime_seconds": 65134.78
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 125.33,
+      "label": "",
+      "at": "2026-12-17T08:39:39.819490Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2172,
+            "failures": 0,
+            "last_success": "2026-12-17T08:39:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2172,
+            "failures": 0,
+            "last_success": "2026-12-17T08:39:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68148,
+          "delivered": 3124,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 17.1,
+        "cpu_seconds": 27.84,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.81,
+        "uptime_seconds": 65150.04
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 140.09,
+      "label": "",
+      "at": "2026-12-17T08:39:54.600956Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2173,
+            "failures": 0,
+            "last_success": "2026-12-17T08:39:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2173,
+            "failures": 0,
+            "last_success": "2026-12-17T08:39:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68163,
+          "delivered": 3139,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 17.1,
+        "cpu_seconds": 27.86,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.86,
+        "uptime_seconds": 65164.82
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 155.38,
+      "label": "",
+      "at": "2026-12-17T08:40:09.866507Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2173,
+            "failures": 0,
+            "last_success": "2026-12-17T08:39:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2173,
+            "failures": 0,
+            "last_success": "2026-12-17T08:39:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68178,
+          "delivered": 3154,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 17.12,
+        "cpu_seconds": 27.87,
+        "goroutines": 31,
+        "heap_alloc_mb": 2.01,
+        "uptime_seconds": 65180.09
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 170.14,
+      "label": "",
+      "at": "2026-12-17T08:40:24.640217Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2174,
+            "failures": 0,
+            "last_success": "2026-12-17T08:40:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2174,
+            "failures": 0,
+            "last_success": "2026-12-17T08:40:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68193,
+          "delivered": 3169,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 17.14,
+        "cpu_seconds": 27.88,
+        "goroutines": 31,
+        "heap_alloc_mb": 2.05,
+        "uptime_seconds": 65194.86
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 185.41,
+      "label": "",
+      "at": "2026-12-17T08:40:40.156167Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2174,
+            "failures": 0,
+            "last_success": "2026-12-17T08:40:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2174,
+            "failures": 0,
+            "last_success": "2026-12-17T08:40:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68209,
+          "delivered": 3185,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 17.14,
+        "cpu_seconds": 27.88,
+        "goroutines": 31,
+        "heap_alloc_mb": 2.09,
+        "uptime_seconds": 65210.38
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 200.43,
+      "label": "",
+      "at": "2026-12-17T08:40:54.916504Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2175,
+            "failures": 0,
+            "last_success": "2026-12-17T08:40:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2175,
+            "failures": 0,
+            "last_success": "2026-12-17T08:40:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68224,
+          "delivered": 3200,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.0,
+        "cpu_seconds": 27.89,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.55,
+        "uptime_seconds": 65225.14
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 215.19,
+      "label": "",
+      "at": "2026-12-17T08:41:09.693368Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2175,
+            "failures": 0,
+            "last_success": "2026-12-17T08:40:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2175,
+            "failures": 0,
+            "last_success": "2026-12-17T08:40:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68238,
+          "delivered": 3214,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.0,
+        "cpu_seconds": 27.9,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.6,
+        "uptime_seconds": 65239.91
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 230.47,
+      "label": "",
+      "at": "2026-12-17T08:41:25.230330Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2176,
+            "failures": 0,
+            "last_success": "2026-12-17T08:41:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2176,
+            "failures": 0,
+            "last_success": "2026-12-17T08:41:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68254,
+          "delivered": 3230,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.0,
+        "cpu_seconds": 27.91,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.64,
+        "uptime_seconds": 65255.45
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 245.0,
+      "label": "",
+      "at": "2026-12-17T08:41:39.494915Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2176,
+            "failures": 0,
+            "last_success": "2026-12-17T08:41:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2176,
+            "failures": 0,
+            "last_success": "2026-12-17T08:41:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68268,
+          "delivered": 3244,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.0,
+        "cpu_seconds": 27.92,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.68,
+        "uptime_seconds": 65269.72
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 260.27,
+      "label": "",
+      "at": "2026-12-17T08:41:54.773290Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2177,
+            "failures": 0,
+            "last_success": "2026-12-17T08:41:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2177,
+            "failures": 0,
+            "last_success": "2026-12-17T08:41:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68283,
+          "delivered": 3259,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.0,
+        "cpu_seconds": 27.93,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.72,
+        "uptime_seconds": 65284.99
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 275.05,
+      "label": "",
+      "at": "2026-12-17T08:42:09.551793Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2177,
+            "failures": 0,
+            "last_success": "2026-12-17T08:41:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2177,
+            "failures": 0,
+            "last_success": "2026-12-17T08:41:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68298,
+          "delivered": 3274,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.0,
+        "cpu_seconds": 27.94,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.85,
+        "uptime_seconds": 65299.77
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 290.33,
+      "label": "",
+      "at": "2026-12-17T08:42:24.825326Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2178,
+            "failures": 0,
+            "last_success": "2026-12-17T08:42:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2178,
+            "failures": 0,
+            "last_success": "2026-12-17T08:42:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68313,
+          "delivered": 3289,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.0,
+        "cpu_seconds": 27.95,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.89,
+        "uptime_seconds": 65315.05
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 305.1,
+      "label": "",
+      "at": "2026-12-17T08:42:39.633518Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2178,
+            "failures": 0,
+            "last_success": "2026-12-17T08:42:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2178,
+            "failures": 0,
+            "last_success": "2026-12-17T08:42:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68328,
+          "delivered": 3304,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 16.0,
+        "cpu_seconds": 27.95,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.93,
+        "uptime_seconds": 65329.85
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 320.41,
+      "label": "",
+      "at": "2026-12-17T08:42:54.890664Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2179,
+            "failures": 0,
+            "last_success": "2026-12-17T08:42:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2179,
+            "failures": 0,
+            "last_success": "2026-12-17T08:42:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68343,
+          "delivered": 3319,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 27.97,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.56,
+        "uptime_seconds": 65345.11
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 335.16,
+      "label": "",
+      "at": "2026-12-17T08:43:09.654183Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2179,
+            "failures": 0,
+            "last_success": "2026-12-17T08:42:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2179,
+            "failures": 0,
+            "last_success": "2026-12-17T08:42:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68358,
+          "delivered": 3334,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 27.97,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.59,
+        "uptime_seconds": 65359.88
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 350.43,
+      "label": "",
+      "at": "2026-12-17T08:43:24.925499Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2180,
+            "failures": 0,
+            "last_success": "2026-12-17T08:43:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2180,
+            "failures": 0,
+            "last_success": "2026-12-17T08:43:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68374,
+          "delivered": 3350,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 27.98,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.64,
+        "uptime_seconds": 65375.15
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 365.2,
+      "label": "",
+      "at": "2026-12-17T08:43:39.961221Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2180,
+            "failures": 0,
+            "last_success": "2026-12-17T08:43:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2180,
+            "failures": 0,
+            "last_success": "2026-12-17T08:43:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68389,
+          "delivered": 3365,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 27.99,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.67,
+        "uptime_seconds": 65390.18
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 380.24,
+      "label": "",
+      "at": "2026-12-17T08:43:54.722974Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2181,
+            "failures": 0,
+            "last_success": "2026-12-17T08:43:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2181,
+            "failures": 0,
+            "last_success": "2026-12-17T08:43:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68403,
+          "delivered": 3379,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.95,
+        "uptime_seconds": 65404.94
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 395.5,
+      "label": "",
+      "at": "2026-12-17T08:44:09.997495Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2181,
+            "failures": 0,
+            "last_success": "2026-12-17T08:43:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2181,
+            "failures": 0,
+            "last_success": "2026-12-17T08:43:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68419,
+          "delivered": 3395,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.02,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.99,
+        "uptime_seconds": 65420.22
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 410.27,
+      "label": "",
+      "at": "2026-12-17T08:44:24.779211Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2182,
+            "failures": 0,
+            "last_success": "2026-12-17T08:44:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2182,
+            "failures": 0,
+            "last_success": "2026-12-17T08:44:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68433,
+          "delivered": 3409,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.02,
+        "goroutines": 19,
+        "heap_alloc_mb": 2.03,
+        "uptime_seconds": 65435
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 425.05,
+      "label": "",
+      "at": "2026-12-17T08:44:39.547154Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2182,
+            "failures": 0,
+            "last_success": "2026-12-17T08:44:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2182,
+            "failures": 0,
+            "last_success": "2026-12-17T08:44:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68448,
+          "delivered": 3424,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.03,
+        "goroutines": 19,
+        "heap_alloc_mb": 2.06,
+        "uptime_seconds": 65449.77
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 440.32,
+      "label": "",
+      "at": "2026-12-17T08:44:54.847610Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2183,
+            "failures": 0,
+            "last_success": "2026-12-17T08:44:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2183,
+            "failures": 0,
+            "last_success": "2026-12-17T08:44:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68463,
+          "delivered": 3439,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.04,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.5,
+        "uptime_seconds": 65465.07
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 455.12,
+      "label": "",
+      "at": "2026-12-17T08:45:09.622679Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2183,
+            "failures": 0,
+            "last_success": "2026-12-17T08:44:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2183,
+            "failures": 0,
+            "last_success": "2026-12-17T08:44:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68478,
+          "delivered": 3454,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.05,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.53,
+        "uptime_seconds": 65479.84
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 470.4,
+      "label": "",
+      "at": "2026-12-17T08:45:24.881719Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2184,
+            "failures": 0,
+            "last_success": "2026-12-17T08:45:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2184,
+            "failures": 0,
+            "last_success": "2026-12-17T08:45:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68493,
+          "delivered": 3469,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.06,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.58,
+        "uptime_seconds": 65495.1
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 485.16,
+      "label": "",
+      "at": "2026-12-17T08:45:39.670132Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2184,
+            "failures": 0,
+            "last_success": "2026-12-17T08:45:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2184,
+            "failures": 0,
+            "last_success": "2026-12-17T08:45:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68508,
+          "delivered": 3484,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.06,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.61,
+        "uptime_seconds": 65509.89
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 500.44,
+      "label": "",
+      "at": "2026-12-17T08:45:54.997999Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2185,
+            "failures": 0,
+            "last_success": "2026-12-17T08:45:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2185,
+            "failures": 0,
+            "last_success": "2026-12-17T08:45:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68524,
+          "delivered": 3500,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.08,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.65,
+        "uptime_seconds": 65525.22
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 515.27,
+      "label": "",
+      "at": "2026-12-17T08:46:09.760458Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2185,
+            "failures": 0,
+            "last_success": "2026-12-17T08:45:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2185,
+            "failures": 0,
+            "last_success": "2026-12-17T08:45:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68538,
+          "delivered": 3514,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.08,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.69,
+        "uptime_seconds": 65539.98
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 530.03,
+      "label": "",
+      "at": "2026-12-17T08:46:24.531633Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2186,
+            "failures": 0,
+            "last_success": "2026-12-17T08:46:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2186,
+            "failures": 0,
+            "last_success": "2026-12-17T08:46:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68553,
+          "delivered": 3529,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.09,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.73,
+        "uptime_seconds": 65554.75
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 545.31,
+      "label": "",
+      "at": "2026-12-17T08:46:39.819442Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2186,
+            "failures": 0,
+            "last_success": "2026-12-17T08:46:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2186,
+            "failures": 0,
+            "last_success": "2026-12-17T08:46:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68568,
+          "delivered": 3544,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.76,
+        "cpu_seconds": 28.1,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.77,
+        "uptime_seconds": 65570.04
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 560.09,
+      "label": "",
+      "at": "2026-12-17T08:46:54.866541Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2187,
+            "failures": 0,
+            "last_success": "2026-12-17T08:46:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2187,
+            "failures": 0,
+            "last_success": "2026-12-17T08:46:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68583,
+          "delivered": 3559,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.57,
+        "cpu_seconds": 28.11,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.45,
+        "uptime_seconds": 65585.09
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 575.14,
+      "label": "",
+      "at": "2026-12-17T08:47:09.633472Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2187,
+            "failures": 0,
+            "last_success": "2026-12-17T08:46:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2187,
+            "failures": 0,
+            "last_success": "2026-12-17T08:46:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68598,
+          "delivered": 3574,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.57,
+        "cpu_seconds": 28.11,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.49,
+        "uptime_seconds": 65599.86
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 590.41,
+      "label": "",
+      "at": "2026-12-17T08:47:24.902392Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2188,
+            "failures": 0,
+            "last_success": "2026-12-17T08:47:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2188,
+            "failures": 0,
+            "last_success": "2026-12-17T08:47:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68613,
+          "delivered": 3589,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.57,
+        "cpu_seconds": 28.13,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.66,
+        "uptime_seconds": 65615.12
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 605.18,
+      "label": "",
+      "at": "2026-12-17T08:47:39.938089Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2188,
+            "failures": 0,
+            "last_success": "2026-12-17T08:47:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2188,
+            "failures": 0,
+            "last_success": "2026-12-17T08:47:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68629,
+          "delivered": 3605,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.57,
+        "cpu_seconds": 28.13,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.7,
+        "uptime_seconds": 65630.16
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 620.21,
+      "label": "",
+      "at": "2026-12-17T08:47:54.724115Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2189,
+            "failures": 0,
+            "last_success": "2026-12-17T08:47:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2189,
+            "failures": 0,
+            "last_success": "2026-12-17T08:47:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68643,
+          "delivered": 3619,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.58,
+        "cpu_seconds": 28.15,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.75,
+        "uptime_seconds": 65644.95
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 635.5,
+      "label": "",
+      "at": "2026-12-17T08:48:09.997578Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2189,
+            "failures": 0,
+            "last_success": "2026-12-17T08:47:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2189,
+            "failures": 0,
+            "last_success": "2026-12-17T08:47:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68659,
+          "delivered": 3635,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.58,
+        "cpu_seconds": 28.15,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.78,
+        "uptime_seconds": 65660.22
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 650.27,
+      "label": "",
+      "at": "2026-12-17T08:48:24.770841Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2190,
+            "failures": 0,
+            "last_success": "2026-12-17T08:48:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2190,
+            "failures": 0,
+            "last_success": "2026-12-17T08:48:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68673,
+          "delivered": 3649,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.58,
+        "cpu_seconds": 28.16,
+        "goroutines": 31,
+        "heap_alloc_mb": 1.84,
+        "uptime_seconds": 65674.99
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 665.04,
+      "label": "",
+      "at": "2026-12-17T08:48:39.556812Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2190,
+            "failures": 0,
+            "last_success": "2026-12-17T08:48:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2190,
+            "failures": 0,
+            "last_success": "2026-12-17T08:48:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68688,
+          "delivered": 3664,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.58,
+        "cpu_seconds": 28.17,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.87,
+        "uptime_seconds": 65689.78
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 680.33,
+      "label": "",
+      "at": "2026-12-17T08:48:54.832402Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2191,
+            "failures": 0,
+            "last_success": "2026-12-17T08:48:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2191,
+            "failures": 0,
+            "last_success": "2026-12-17T08:48:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68703,
+          "delivered": 3679,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.66,
+        "cpu_seconds": 28.18,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.51,
+        "uptime_seconds": 65705.05
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 695.11,
+      "label": "",
+      "at": "2026-12-17T08:49:09.605214Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2191,
+            "failures": 0,
+            "last_success": "2026-12-17T08:48:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2191,
+            "failures": 0,
+            "last_success": "2026-12-17T08:48:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68718,
+          "delivered": 3694,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.66,
+        "cpu_seconds": 28.19,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.55,
+        "uptime_seconds": 65719.83
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 710.38,
+      "label": "",
+      "at": "2026-12-17T08:49:24.868146Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2192,
+            "failures": 0,
+            "last_success": "2026-12-17T08:49:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2192,
+            "failures": 0,
+            "last_success": "2026-12-17T08:49:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68733,
+          "delivered": 3709,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.66,
+        "cpu_seconds": 28.2,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.59,
+        "uptime_seconds": 65735.09
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 725.14,
+      "label": "",
+      "at": "2026-12-17T08:49:39.639570Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2192,
+            "failures": 0,
+            "last_success": "2026-12-17T08:49:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2192,
+            "failures": 0,
+            "last_success": "2026-12-17T08:49:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68748,
+          "delivered": 3724,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.66,
+        "cpu_seconds": 28.21,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.63,
+        "uptime_seconds": 65749.86
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 740.41,
+      "label": "",
+      "at": "2026-12-17T08:49:54.925423Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2193,
+            "failures": 0,
+            "last_success": "2026-12-17T08:49:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2193,
+            "failures": 0,
+            "last_success": "2026-12-17T08:49:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68763,
+          "delivered": 3739,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.66,
+        "cpu_seconds": 28.21,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.67,
+        "uptime_seconds": 65765.15
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 755.2,
+      "label": "",
+      "at": "2026-12-17T08:50:09.703338Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2193,
+            "failures": 0,
+            "last_success": "2026-12-17T08:49:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2193,
+            "failures": 0,
+            "last_success": "2026-12-17T08:49:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68778,
+          "delivered": 3754,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.66,
+        "cpu_seconds": 28.23,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.71,
+        "uptime_seconds": 65779.92
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 770.48,
+      "label": "",
+      "at": "2026-12-17T08:50:24.972818Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2194,
+            "failures": 0,
+            "last_success": "2026-12-17T08:50:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2194,
+            "failures": 0,
+            "last_success": "2026-12-17T08:50:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68794,
+          "delivered": 3770,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.66,
+        "cpu_seconds": 28.23,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.75,
+        "uptime_seconds": 65795.19
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 785.25,
+      "label": "",
+      "at": "2026-12-17T08:50:40.002696Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2194,
+            "failures": 0,
+            "last_success": "2026-12-17T08:50:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2194,
+            "failures": 0,
+            "last_success": "2026-12-17T08:50:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68809,
+          "delivered": 3785,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.67,
+        "cpu_seconds": 28.24,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.79,
+        "uptime_seconds": 65810.22
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 800.28,
+      "label": "",
+      "at": "2026-12-17T08:50:54.784463Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2195,
+            "failures": 0,
+            "last_success": "2026-12-17T08:50:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2195,
+            "failures": 0,
+            "last_success": "2026-12-17T08:50:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68823,
+          "delivered": 3799,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.67,
+        "cpu_seconds": 28.25,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.46,
+        "uptime_seconds": 65825.01
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 815.06,
+      "label": "",
+      "at": "2026-12-17T08:51:09.555334Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2195,
+            "failures": 0,
+            "last_success": "2026-12-17T08:50:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2195,
+            "failures": 0,
+            "last_success": "2026-12-17T08:50:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68838,
+          "delivered": 3814,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.67,
+        "cpu_seconds": 28.25,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.49,
+        "uptime_seconds": 65839.78
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 830.33,
+      "label": "",
+      "at": "2026-12-17T08:51:25.072949Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2196,
+            "failures": 0,
+            "last_success": "2026-12-17T08:51:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2196,
+            "failures": 0,
+            "last_success": "2026-12-17T08:51:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68854,
+          "delivered": 3830,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.69,
+        "cpu_seconds": 28.27,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.79,
+        "uptime_seconds": 65855.29
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 845.35,
+      "label": "",
+      "at": "2026-12-17T08:51:39.853470Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2196,
+            "failures": 0,
+            "last_success": "2026-12-17T08:51:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2196,
+            "failures": 0,
+            "last_success": "2026-12-17T08:51:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68868,
+          "delivered": 3844,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.69,
+        "cpu_seconds": 28.28,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.82,
+        "uptime_seconds": 65870.07
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 860.13,
+      "label": "",
+      "at": "2026-12-17T08:51:54.900246Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2197,
+            "failures": 0,
+            "last_success": "2026-12-17T08:51:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2197,
+            "failures": 0,
+            "last_success": "2026-12-17T08:51:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68883,
+          "delivered": 3859,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.69,
+        "cpu_seconds": 28.29,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.86,
+        "uptime_seconds": 65885.12
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 875.17,
+      "label": "",
+      "at": "2026-12-17T08:52:09.704917Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2197,
+            "failures": 0,
+            "last_success": "2026-12-17T08:51:49Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2197,
+            "failures": 0,
+            "last_success": "2026-12-17T08:51:49Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68898,
+          "delivered": 3874,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.69,
+        "cpu_seconds": 28.3,
+        "goroutines": 19,
+        "heap_alloc_mb": 1.9,
+        "uptime_seconds": 65899.93
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 890.48,
+      "label": "",
+      "at": "2026-12-17T08:52:24.986589Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2198,
+            "failures": 0,
+            "last_success": "2026-12-17T08:52:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2198,
+            "failures": 0,
+            "last_success": "2026-12-17T08:52:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68914,
+          "delivered": 3890,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.7,
+        "cpu_seconds": 28.31,
+        "goroutines": 31,
+        "heap_alloc_mb": 2.07,
+        "uptime_seconds": 65915.21
+      },
+      "stats_status": 200
+    },
+    {
+      "elapsed_s": 905.26,
+      "label": "",
+      "at": "2026-12-17T08:52:39.750954Z",
+      "info": {
+        "heartbeats": [
+          {
+            "name": "valkey",
+            "configured": true,
+            "successes": 2198,
+            "failures": 0,
+            "last_success": "2026-12-17T08:52:19Z"
+          },
+          {
+            "name": "kafka",
+            "configured": true,
+            "successes": 2198,
+            "failures": 0,
+            "last_success": "2026-12-17T08:52:19Z"
+          }
+        ],
+        "hub": {
+          "subscribers": 1,
+          "emitted": 68928,
+          "delivered": 3904,
+          "dropped_deliveries": 0,
+          "baseline_rate_per_second": 1,
+          "burst_rate_per_second": 100,
+          "burst_active": false
+        },
+        "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+      },
+      "info_status": 200,
+      "stats": {
+        "rss_mb": 15.7,
+        "cpu_seconds": 28.32,
+        "goroutines": 31,
+        "heap_alloc_mb": 2.11,
+        "uptime_seconds": 65929.97
+      },
+      "stats_status": 200
+    }
+  ],
+  "burst": [
+    {
+      "attempt": 1,
+      "elapsed_s": 30.44,
+      "status": 202,
+      "ms": 133.5,
+      "retry_after": null,
+      "body": {
+        "baseline_rate": 1,
+        "keep_stream_open": "GET /demo/events to receive the burst as SSE",
+        "rate_per_second": 100,
+        "status": "burst_started",
+        "until": "2026-12-17T08:38:34Z",
+        "window_seconds": 30
+      }
+    },
+    {
+      "attempt": 2,
+      "elapsed_s": 32.15,
+      "status": 409,
+      "ms": 150.4,
+      "retry_after": "28",
+      "body": {
+        "error": {
+          "code": "BURST_ACTIVE",
+          "message": "a burst is already running until 2026-12-17T08:38:34Z"
+        }
+      }
+    }
+  ],
+  "finished_at": "2026-12-17T08:52:54.777699Z",
+  "stream_error": null,
+  "stream_duration_s": 920.55,
+  "stream_ended_early": false,
+  "sse_bytes_total": 561900,
+  "sse_bytes_per_second": 610.4,
+  "event_counts": {
+    "hello": 1,
+    "position": 3919,
+    "heartbeat": 61
+  },
+  "events_total": 3981,
+  "positions": 3919,
+  "positions_per_second": 4.257,
+  "bytes_per_event": 141.15,
+  "projected_30d_gb_at_baseline_1eps": 0.366,
+  "heartbeat_count": 61,
+  "heartbeat_intervals_ms": {
+    "min": 14998.4,
+    "avg": 15000.0,
+    "max": 15001.7
+  },
+  "heartbeat_times_s": [
+    15.21,
+    30.21,
+    45.21,
+    60.21,
+    75.21,
+    "...",
+    855.21,
+    870.21,
+    885.21,
+    900.21,
+    915.21
+  ],
+  "heartbeat_max_gap_s": 15.002,
+  "hello": {
+    "baseline_rate": 1,
+    "burst_rate": 100,
+    "burst_window_seconds": 30,
+    "service": "orbit-demo",
+    "time": "2026-12-17T08:37:34Z"
+  },
+  "bucket_seconds": 1,
+  "event_buckets": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    58,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    102,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    101,
+    45,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "last_info": {
+    "heartbeats": [
+      {
+        "name": "valkey",
+        "configured": true,
+        "successes": 2198,
+        "failures": 0,
+        "last_success": "2026-12-17T08:52:19Z"
+      },
+      {
+        "name": "kafka",
+        "configured": true,
+        "successes": 2198,
+        "failures": 0,
+        "last_success": "2026-12-17T08:52:19Z"
+      }
+    ],
+    "hub": {
+      "subscribers": 1,
+      "emitted": 68928,
+      "delivered": 3904,
+      "dropped_deliveries": 0,
+      "baseline_rate_per_second": 1,
+      "burst_rate_per_second": 100,
+      "burst_active": false
+    },
+    "commit": "b533a1004927b2253d0fa69857377daabf9ee964"
+  },
+  "rss_mb": {
+    "first": 15.2,
+    "min": 15.2,
+    "max": 17.14,
+    "last": 15.7
+  },
+  "cpu_seconds_delta": 0.97,
+  "uptime_seconds_delta": 875.22
+}
