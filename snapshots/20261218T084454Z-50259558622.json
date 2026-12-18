@@ -1,0 +1,90 @@
+{
+  "ts": "2026-12-18T08:44:54.407861Z",
+  "run_id": "50259558622",
+  "event": "schedule",
+  "base_url": "https://orbit-demo-83cu.onrender.com",
+  "readyz": {
+    "status": 200,
+    "ms": 230.2,
+    "body": {
+      "checks": {
+        "core": "up",
+        "ingest": "up",
+        "projector": "up",
+        "worker": "up"
+      },
+      "status": "ok"
+    }
+  },
+  "healthz": {
+    "status": 200,
+    "ms": 152.6,
+    "body": {
+      "service": "orbit-demo",
+      "status": "ok"
+    }
+  },
+  "info": {
+    "status": 200,
+    "ms": 148.7,
+    "body": {
+      "commit": "b533a1004927b2253d0fa69857377daabf9ee964",
+      "config": {
+        "burst_rate_per_second": 100,
+        "burst_window_seconds": 30,
+        "core_addr": "127.0.0.1:18081",
+        "db_max_conns": 6,
+        "edge_addr": "0.0.0.0:10000",
+        "heartbeat_interval": "30s",
+        "ingest_addr": "127.0.0.1:18082",
+        "kafka_brokers": 1,
+        "kafka_custom_ca": true,
+        "kafka_topic": "orbit.heartbeat",
+        "projector_addr": "127.0.0.1:18083",
+        "sim_rate_per_second": 1,
+        "sse_heartbeat": "15s",
+        "valkey_configured": true,
+        "worker_addr": "127.0.0.1:18084"
+      },
+      "heartbeats": [
+        {
+          "name": "valkey",
+          "configured": true,
+          "successes": 5063,
+          "failures": 0,
+          "last_success": "2026-12-18T08:44:49Z"
+        },
+        {
+          "name": "kafka",
+          "configured": true,
+          "successes": 5063,
+          "failures": 0,
+          "last_success": "2026-12-18T08:44:49Z"
+        }
+      ],
+      "hub": {
+        "subscribers": 0,
+        "emitted": 154864,
+        "delivered": 9205,
+        "dropped_deliveries": 0,
+        "baseline_rate_per_second": 1,
+        "burst_rate_per_second": 100,
+        "burst_active": false
+      },
+      "service": "orbit-demo",
+      "version": "dev"
+    }
+  },
+  "stats": {
+    "status": 200,
+    "ms": 162.8,
+    "body": {
+      "rss_bytes": 13258752,
+      "cpu_seconds": 65.09,
+      "goroutines": 29,
+      "heap_alloc_bytes": 2037272,
+      "heap_sys_bytes": 7569408,
+      "uptime_seconds": 151865.32
+    }
+  }
+}
